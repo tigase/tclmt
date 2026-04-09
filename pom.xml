@@ -16,16 +16,18 @@
   ~ along with this program. Look for COPYING file in the top folder.
   ~ If not, see http://www.gnu.org/licenses/.
   -->
-
-<project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://maven.apache.org/POM/4.0.0"
-         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+<project
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns="http://maven.apache.org/POM/4.0.0"
+    xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd"
+>
     <modelVersion>4.0.0</modelVersion>
 
     <parent>
         <groupId>tigase</groupId>
         <artifactId>tigase-projects-parent</artifactId>
-        <version>1.0.0-SNAPSHOT</version>
-        <relativePath/>
+        <version>1.0.7-SNAPSHOT</version>
+        <relativePath />
     </parent>
 
     <properties>
@@ -58,11 +60,11 @@
         <url>http://www.tigase.net</url>
     </organization>
 
-    <scm>
+    <!-- <scm>
         <connection>scm:svn:https://svn.tigase.org/reps/tclmt/trunk</connection>
         <developerConnection>scm:svn:https://svn.tigase.org/reps/tclmt/trunk</developerConnection>
         <url>https://svn.tigase.org/reps/tclmt</url>
-    </scm>
+    </scm> -->
 
     <dependencies>
         <dependency>
@@ -73,10 +75,18 @@
         </dependency>
         <dependency>
             <groupId>org.codehaus.groovy</groupId>
-            <artifactId>groovy-all</artifactId>
-            <version>1.8.1</version>
+            <artifactId>groovy</artifactId>
+            <version>${groovyVersion}</version>
             <scope>compile</scope>
         </dependency>
+        <dependency>
+            <groupId>org.codehaus.groovy</groupId>
+            <artifactId>groovy-jsr223</artifactId>
+            <version>${groovyVersion}</version>
+            <scope>provided</scope>
+        </dependency>
+
+
     </dependencies>
 
     <build>
