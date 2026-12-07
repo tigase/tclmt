@@ -114,4 +114,11 @@
             </plugin>
         </plugins>
     </build>
+
+    <repositories>
+        <repository>
+            <id>tigase</id>
+            <url>https://maven-repo.tigase.org/repository/tigase</url>
+        </repository>
+    </repositories>
 </project>
